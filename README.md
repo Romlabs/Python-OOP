@@ -1,5 +1,8 @@
 ## Explain the overall design of your program and justify why you chose this particular class structure and set of user-defined methods.
+The program follows a simple procedural design where each function handles a specific task, such as creating records, viewing records, and generating unique IDs. This structure was chosen to keep the program easy to understand, maintain, and debug, especially for bacic file-based data management. Separating task into functions improves readability and allows reuse of logic like ID generation.
 
 ## Describe how user input is handled in your program and discuss the role of exception handling (try–except) in preventing incorrect or unexpected behavior.
+User input is handled using the user inputs function, allowing users to enter perosonal information and menu choices interactively. Exceptions handling using try-except is applied when accessing the file to prevent the program from crashing if the record file does not exist. This ensures smoother execution and provides user-friendly messages instead of runtime errors.
 
 ## Identify one limitation of your current implementation and explain how it could be improved using additional OOP concepts or better error handling.
+One limitation I could point out would be that it does not validate user input, such as ensuring age is numeric or field are not left empty. This could be improved by adding input validation and more specific exception handling to catch incorrect data types. Additionally converting the program into a class-based design would better demonstrate encaptualtion and make any furture adjustment much more easier. 
